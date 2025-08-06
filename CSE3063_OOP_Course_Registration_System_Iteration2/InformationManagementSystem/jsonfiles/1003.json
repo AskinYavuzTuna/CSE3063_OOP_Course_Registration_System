@@ -1,0 +1,9 @@
+{
+    "type": "student",
+    "name": "Ahmet Yılmaz",
+    "advisorId": "2001",
+    "selectedCourseSections": [],
+    "verifiedCourseSections": [],
+    "finishedCourses": [ "CSE1200-2.5" ]
+  }
+  

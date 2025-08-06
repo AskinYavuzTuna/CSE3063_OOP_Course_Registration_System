@@ -1,0 +1,21 @@
+{
+    "type": "Course",
+    "prerequisites": ["CSE1242"],
+    "courseName": "CSE2138 - Systems Programming",
+    "academicYear": "2",
+    "courseSections": [
+      {
+        "sectionNumber": "1",
+        "day": "Monday",
+        "time": "14:00-14:50",
+        "room": "M2.Z11"
+      },
+      {
+        "sectionNumber": "2",
+        "day": "Friday",
+        "time": "10:00-10:50",
+        "room": "M2.103"
+      }
+    ]
+  }
+  

@@ -1,0 +1,22 @@
+{
+    "type": "Course",
+    "prerequisites": ["CSE2225"],
+    "courseName": "CSE3033 - Operating Systems",
+    "academicYear": "3",
+    "courseSections": [
+      {
+        "sectionNumber": "1",
+        "day": "Tuesday",
+        "time": "15:00-15:50",
+        "room": "M2.103"
+      },
+      {
+        "sectionNumber": "2",
+        "day": "Thursday",
+        "time": "11:00-11:50",
+        "room": "M2.Z11"
+      }
+    ]
+  }
+  
+  

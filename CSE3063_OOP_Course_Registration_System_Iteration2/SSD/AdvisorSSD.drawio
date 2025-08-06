@@ -1,0 +1,135 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="24.9.3">
+  <diagram name="Page-1" id="nbQW8_URPKPlxkp_sh_F">
+    <mxGraphModel dx="2465" dy="869" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-12" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-50" y="230" width="800" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-20" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="320" width="690" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-11" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="50" y="370" width="590" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-1" value="Advisor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="110" y="50" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-2" value="&lt;u&gt;:System&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="510" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-3" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="MfjI9Xuou9rWNjmTUFEz-2" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="570" y="840" as="sourcePoint" />
+            <mxPoint x="450" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-4" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="125" y="840" as="sourcePoint" />
+            <mxPoint x="124.5" y="128" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-18" value="[Approve Course]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="MfjI9Xuou9rWNjmTUFEz-4" vertex="1" connectable="0">
+          <mxGeometry x="0.3337" y="2" relative="1" as="geometry">
+            <mxPoint y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-19" value="[Reject Course]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="MfjI9Xuou9rWNjmTUFEz-4" vertex="1" connectable="0">
+          <mxGeometry x="0.0107" y="2" relative="1" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-1" value="[More Students]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="MfjI9Xuou9rWNjmTUFEz-4">
+          <mxGeometry x="0.6472" y="2" relative="1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-2" value="[More Courses]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="MfjI9Xuou9rWNjmTUFEz-4">
+          <mxGeometry x="0.3961" relative="1" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-5" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="160" as="sourcePoint" />
+            <mxPoint x="570" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-6" value="Select Course Verification from Menu" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="220" y="128" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-7" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="570" y="211" as="sourcePoint" />
+            <mxPoint x="120" y="211" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-8" value="Display Student List&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="260" y="180" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-9" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="280" as="sourcePoint" />
+            <mxPoint x="570" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-10" value="Select Student From Student List" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="220" y="248" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-13" value="Loop" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-50" y="230" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="125" y="480" as="sourcePoint" />
+            <mxPoint x="565" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-16" value="alt" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="50" y="370" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-22" value="Loop" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="10" y="320" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-23" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="125" y="440" as="sourcePoint" />
+            <mxPoint x="565" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-24" value="Approve Course" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="270" y="410" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-26" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="125" y="540" as="sourcePoint" />
+            <mxPoint x="565" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MfjI9Xuou9rWNjmTUFEz-27" value="Reject Course" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="260" y="540" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-3" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="570" y="720" as="sourcePoint" />
+            <mxPoint x="120" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-4" value="Student Status Updated Message" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="250" y="693" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-5" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="125" y="680" as="sourcePoint" />
+            <mxPoint x="565" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0jb8z100dGOl4dT9nNZX-6" value="Submit Approved Course Lİst" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="225" y="650" width="240" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

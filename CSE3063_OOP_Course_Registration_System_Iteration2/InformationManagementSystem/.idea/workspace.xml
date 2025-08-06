@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e998a1b6-2f90-4a45-b889-36c5ff48dd03" name="Changes" comment="some test are completed and some errors are fixed">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/CourseJsonHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/CourseJsonHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/SchedulerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/SchedulerController.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ozanyildirim22&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/barisk-p/CSE3063F24P1_GRP15.git&quot;,
+    &quot;accountId&quot;: &quot;01f17ff9-c153-47f5-82ee-fd67ff8789a1&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2paCr3l9EXFjGI0HWbZagQgLpCi" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Application.UserInterface.executor": "Run",
+    "JUnit.ClassroomTest.executor": "Run",
+    "JUnit.CourseTest.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.InformationManagementSystem [install].executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "iteration2",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ozan/Desktop/CSE3063F24P1_GRP15/InformationManagementSystem/src/test/java",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ozan\Desktop\CSE3063F24P1_GRP15\InformationManagementSystem\src\test\java" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="UserInterface" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="UserInterface" />
+      <module name="InformationManagementSystem" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.UserInterface" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9f38398b9061-39b83d9b5494-intellij.indexing.shared.core-IU-241.18034.62" />
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-IU-241.18034.62" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e998a1b6-2f90-4a45-b889-36c5ff48dd03" name="Changes" comment="" />
+      <created>1732994997997</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1732994997997</updated>
+      <workItem from="1732994999090" duration="5981000" />
+      <workItem from="1733053349837" duration="905000" />
+      <workItem from="1733056247145" duration="18719000" />
+      <workItem from="1733138317082" duration="20800000" />
+      <workItem from="1733167634131" duration="6138000" />
+      <workItem from="1733218893473" duration="14033000" />
+    </task>
+    <task id="LOCAL-00001" summary="&quot;Json handler functions are added&quot;">
+      <option name="closed" value="true" />
+      <created>1733068513398</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1733068513398</updated>
+    </task>
+    <task id="LOCAL-00002" summary="JsonHandler class is divided">
+      <option name="closed" value="true" />
+      <created>1733079297349</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1733079297349</updated>
+    </task>
+    <task id="LOCAL-00003" summary="write operations are added">
+      <option name="closed" value="true" />
+      <created>1733083188000</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1733083188000</updated>
+    </task>
+    <task id="LOCAL-00004" summary="transcript operations are added">
+      <option name="closed" value="true" />
+      <created>1733150100361</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1733150100361</updated>
+    </task>
+    <task id="LOCAL-00005" summary="transcript operations are added">
+      <option name="closed" value="true" />
+      <created>1733150141952</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1733150141952</updated>
+    </task>
+    <task id="LOCAL-00006" summary="transcript operations are added">
+      <option name="closed" value="true" />
+      <created>1733151200875</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1733151200875</updated>
+    </task>
+    <task id="LOCAL-00007" summary="registration system functionalities are added">
+      <option name="closed" value="true" />
+      <created>1733173098512</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1733173098512</updated>
+    </task>
+    <task id="LOCAL-00008" summary="registration system functionalities are added">
+      <option name="closed" value="true" />
+      <created>1733173213770</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1733173213770</updated>
+    </task>
+    <task id="LOCAL-00009" summary="course scheduler functionalities are added">
+      <option name="closed" value="true" />
+      <created>1733225257346</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1733225257346</updated>
+    </task>
+    <task id="LOCAL-00010" summary="course scheduler functionalities are added">
+      <option name="closed" value="true" />
+      <created>1733230970970</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1733230970970</updated>
+    </task>
+    <task id="LOCAL-00011" summary="some test are completed and some errors are fixed">
+      <option name="closed" value="true" />
+      <created>1733232953804</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1733232953804</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="&quot;Json handler functions are added&quot;" />
+    <MESSAGE value="JsonHandler class is divided" />
+    <MESSAGE value="write operations are added" />
+    <MESSAGE value="transcript operations are added" />
+    <MESSAGE value="registration system functionalities are added" />
+    <MESSAGE value="course scheduler functionalities are added" />
+    <MESSAGE value="some test are completed and some errors are fixed" />
+    <option name="LAST_COMMIT_MESSAGE" value="some test are completed and some errors are fixed" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/RegistrationController.java</url>
+          <line>188</line>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/RegistrationController.java</url>
+          <line>187</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/RegistrationController.java</url>
+          <line>93</line>
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram name="Page-1" id="5Q-cznw38kIsz_cxK-O1">
+    <mxGraphModel dx="1434" dy="-1461" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="3260" width="570" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-2" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="3450" width="530" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-3" value="&lt;u&gt;:System&lt;/u&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="3100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-4" value="[Successful update]" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1" target="NY5SXKJtHzOypnD4vx6f-17">
+          <mxGeometry x="-0.0625" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="3800" as="sourcePoint" />
+            <mxPoint x="185" y="3160" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-5" value="[Conflict acquired]" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="NY5SXKJtHzOypnD4vx6f-4">
+          <mxGeometry x="-0.4125" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-6" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="NY5SXKJtHzOypnD4vx6f-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="3790" as="sourcePoint" />
+            <mxPoint x="590" y="3180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-7" value="Choose Section" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="3280" as="sourcePoint" />
+            <mxPoint x="580" y="3280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-8" value="Section Clasroom" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="3340" as="sourcePoint" />
+            <mxPoint x="180" y="3340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-9" value="Enter New Clasroom" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="3389.5" as="sourcePoint" />
+            <mxPoint x="580" y="3389.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-10" value="Clasroom Updated Message" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="3530" as="sourcePoint" />
+            <mxPoint x="180" y="3530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-11" value="Edit Section Classroom" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="3200" as="sourcePoint" />
+            <mxPoint x="580" y="3200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-12" value="Sections" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="3230" as="sourcePoint" />
+            <mxPoint x="180" y="3230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-13" value="Loop" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="3260" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-14" value="alt" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="3450" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="3590" as="sourcePoint" />
+            <mxPoint x="580" y="3590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-16" value="Conflict Notification" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="3660" as="sourcePoint" />
+            <mxPoint x="180" y="3660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NY5SXKJtHzOypnD4vx6f-17" value="&lt;u&gt;:Department Head&lt;/u&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="3100" width="40" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

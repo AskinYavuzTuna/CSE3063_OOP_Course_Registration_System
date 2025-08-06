@@ -1,0 +1,17 @@
+Index: src/test/java/jsonfiles/c1615.json
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>{   \"type\":\"Course\",\r\n    \"courseName\": \"Web Development\",\r\n    \"academicYear\":\"3\",\r\n    \"courseSections\":[\r\n        {\r\n            \"sectionNumber\":\"1\",\r\n            \"day\":\"Monday\",\r\n            \"time\":\"10:00-11:00\",\r\n            \"room\":\"M2Z11\"\r\n        },\r\n        {\r\n            \"sectionNumber\":\"2\",\r\n            \"day\":\"friday\",\r\n            \"time\":\"11:00-12:00\",\r\n            \"room\":\"M2Z11\"\r\n        }\r\n    ],\r\n    \"prerequisites\": [\r\n        \"CS3056\"\r\n    ]\r\n\r\n}
+===================================================================
+diff --git a/src/test/java/jsonfiles/c1615.json b/src/test/java/jsonfiles/c1615.json
+--- a/src/test/java/jsonfiles/c1615.json	
++++ b/src/test/java/jsonfiles/c1615.json	
+@@ -10,7 +10,7 @@
+         },
+         {
+             "sectionNumber":"2",
+-            "day":"friday",
++            "day":"Friday",
+             "time":"11:00-12:00",
+             "room":"M2Z11"
+         }

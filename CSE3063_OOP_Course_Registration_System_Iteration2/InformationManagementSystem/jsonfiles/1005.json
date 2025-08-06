@@ -1,0 +1,9 @@
+{
+    "type": "student",
+    "name": "Mehmet Ak",
+    "advisorId": "2002",
+    "selectedCourseSections": [],
+    "verifiedCourseSections": [],
+    "finishedCourses": [ "CSE1242-2.5", "CSE1200-3.0", "CSE2138-3.0", "CSE2225-3.5" ]
+  }
+  

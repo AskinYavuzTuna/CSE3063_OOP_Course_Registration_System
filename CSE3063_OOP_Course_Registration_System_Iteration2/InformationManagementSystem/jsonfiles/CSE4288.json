@@ -1,0 +1,21 @@
+{
+    "type": "Course",
+    "prerequisites": ["CSE3033"],
+    "courseName": "CSE4288 - Introduction to Machine Learning",
+    "academicYear": "4",
+    "courseSections": [
+      {
+        "sectionNumber": "1",
+        "day": "Monday",
+        "time": "14:00-14:50",
+        "room": "M2.103"
+      },
+      {
+        "sectionNumber": "2",
+        "day": "Tuesday",
+        "time": "10:00-10:50",
+        "room": "M2.103"
+      }
+    ]
+  }
+  

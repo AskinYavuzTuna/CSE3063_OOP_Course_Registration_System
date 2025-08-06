@@ -1,0 +1,16 @@
+[
+    {
+        "NameSurname": "Serap Korkmaz",
+        "ID": "101",
+        "studentsNames": ["user1","user2","user3","user7", "user8"],
+        "userName": "UserAdv1",
+        "Password": "Adv1"
+    },
+    {
+        "NameSurname": "Zuhal Yılmaz",
+        "ID": "102",
+        "studentsNames": ["user4","user5","user6","user9", "user10"],
+        "userName": "UserAdv2",
+        "Password": "Adv2"
+    }
+]

@@ -1,0 +1,928 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.3">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="8088" dy="4801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-254" value="Advisor" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=35;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;swimlaneLine=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1200" y="-590" width="540" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-350" value="&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;span class=&quot;hljs-selector-tag&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;hljs-selector-tag&quot;&gt;_students&lt;/span&gt;: &lt;span class=&quot;hljs-selector-tag&quot;&gt;List&lt;/span&gt;&lt;span class=&quot;hljs-selector-attr&quot;&gt;[Student]&lt;/span&gt;&amp;nbsp;&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;span class=&quot;hljs-selector-tag&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;hljs-selector-tag&quot;&gt;_user_json&lt;/span&gt;: &lt;span class=&quot;hljs-selector-tag&quot;&gt;UserJsonHandler&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;strokeColor=default;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="35" width="540" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-256" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;infos&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_id&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="89" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-257" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;send_verified_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;transcript&lt;/span&gt;: Transcript, &lt;span class=&quot;hljs-attribute&quot;&gt;verified_courses&lt;/span&gt;: List[CourseSection]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="115" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-258" value="+ sendRejectedCourses(transcript: Transcript, rejectedCourses, ArrayList&amp;lt;CourseSection&amp;gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="141" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-260" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;get_student_list&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-selector-tag&quot;&gt;List&lt;/span&gt;&lt;span class=&quot;hljs-selector-attr&quot;&gt;[Student]&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="167" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-261" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_student&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="193" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-366" value="&lt;div&gt;+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;main_menu&lt;/span&gt;(user_interface): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-254" vertex="1">
+          <mxGeometry y="219" width="540" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-266" value="Course" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-2470" y="-1410" width="450" height="652" as="geometry">
+            <mxRectangle x="-2650" y="-220" width="80" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-267" value=" - _course_sections: List[CourseSection]  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="26" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-268" value="- _prerequisite_courses: List[Course]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="52" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-269" value="- _course_code: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="78" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-270" value="- _year: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="104" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-395" value="- _name: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;&lt;div&gt;&lt;span class=&quot;hljs-type&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="130" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-55" value="- credits: int                           " style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="156" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-56" value="- technical_elective: &lt;span class=&quot;hljs-type&quot;&gt;bool&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="186" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-398" value="+ __init__(prerequisite_courses: List[Course] = &lt;span class=&quot;hljs-literal&quot;&gt;None&lt;/span&gt;, course_code: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt; = &lt;span class=&quot;hljs-literal&quot;&gt;None&lt;/span&gt;)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="216" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-275" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_name&lt;/span&gt;(): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="242" width="450" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-276" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_course_code&lt;/span&gt;(): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="270" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-396" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_prerequisite&lt;/span&gt;(course: Course) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="296" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-397" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_course_code&lt;/span&gt;(course_code: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="322" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-274" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_course_sections&lt;/span&gt;(): List[CourseSection]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="348" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-399" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_course_section&lt;/span&gt;(course_section: CourseSection): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="374" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-400" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;check_prerequisites&lt;/span&gt;(student: Student): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="400" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-401" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_name&lt;/span&gt;(name: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="426" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="JXbSvfjL6CNKZqZDn-6y-0" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_course_sections&lt;/span&gt;(course_sections: List[CourseSection]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="452" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-273" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_year&lt;/span&gt;(year: &lt;span class=&quot;hljs-type&quot;&gt;str&lt;/span&gt;): void&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="478" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-272" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_credits&lt;/span&gt;(credits: int): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="504" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-402" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_credit&lt;/span&gt;(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="530" width="450" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="JXbSvfjL6CNKZqZDn-6y-1" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_year&lt;/span&gt;(): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="556" width="450" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-57" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" parent="X_g6PZdBIGWw3gF6ynNo-266" source="OKa2WA-v2peIcIL3JR4k-56" target="OKa2WA-v2peIcIL3JR4k-56" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="310" as="sourcePoint" />
+            <mxPoint x="190" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-58" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_technical_elective&lt;/span&gt;(): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="588" width="450" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-59" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_technical_elective&lt;/span&gt;(technical_elective: &lt;span class=&quot;hljs-type&quot;&gt;bool&lt;/span&gt;): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-266" vertex="1">
+          <mxGeometry y="620" width="450" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-277" value="CourseSection" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-2490" y="-240" width="690" height="860" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-278" value=" - _day: str  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="26" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-279" value="- _day: str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="52" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-280" value="&amp;nbsp;- _section_number: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="78" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-281" value="&amp;nbsp;- _capacity: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="104" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-282" value="- _id: str&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="130" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-283" value="- _number_of_students: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="156" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-284" value="- _course: Optional[&lt;span class=&quot;hljs-string&quot;&gt;&#39;Course&#39;&lt;/span&gt;]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="182" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-285" value="- _classroom: Optional[&lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;]&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="208" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-286" value="- _waiting_students: Deque[&lt;span class=&quot;hljs-string&quot;&gt;&#39;Student&#39;&lt;/span&gt;]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="234" width="690" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-73" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;- _lecturer: Optional[&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot; class=&quot;hljs-string&quot;&gt;&#39;Lecturer&#39;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;]&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="270" width="690" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-287" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="290" width="690" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-288" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;day&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;hour&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;section_number&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Course&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;lecturer&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Lecturer&#39;&lt;/span&gt;)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="298" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-289" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_classroom&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="324" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-290" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_day&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;day&lt;/span&gt;: str) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="350" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-291" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_hour&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;hour&lt;/span&gt;: str): void&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="376" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-292" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;enroll&lt;/span&gt;() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="402" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-293" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_classroom&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="428" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-294" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_capacity&lt;/span&gt;():&amp;nbsp;&amp;nbsp;&lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="454" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-295" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_course&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-string&quot;&gt;&#39;Course&#39;&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="480" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-296" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_day&lt;/span&gt;(): str&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="506" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-297" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_hour&lt;/span&gt;() : str&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="532" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-299" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_section_number&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="558" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-300" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_waiting_students&lt;/span&gt;(): Deque[&lt;span class=&quot;hljs-string&quot;&gt;&#39;Student&#39;&lt;/span&gt;]&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="584" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-301" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_section_number&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section_number&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="610" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-302" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_id&lt;/span&gt;(): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="636" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-298" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;new_capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;) : void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="662" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-303" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_number_of_students&lt;/span&gt;(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="688" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-304" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_number_of_students&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;number_of_students&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="714" width="690" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-305" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_id&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section_id&lt;/span&gt;: str) : void&amp;nbsp; &amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="740" width="690" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-74" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_course&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Course&#39;&lt;/span&gt;) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="770" width="690" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-75" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_lecturer&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;lecturer&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Lecturer&#39;&lt;/span&gt;)&amp;nbsp; &amp;nbsp;: void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="800" width="690" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-76" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_lecturer&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-string&quot;&gt;&#39;Lecturer&#39;&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-277" vertex="1">
+          <mxGeometry y="830" width="690" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-306" value="Person {abstract}" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1940" y="-970" width="350" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-307" value="- _full_name: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="26" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-308" value="&amp;nbsp;- _&lt;span class=&quot;hljs-built_in&quot;&gt;id&lt;/span&gt;: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="52" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-309" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="78" width="350" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-310" value="+ Person(full_name: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;, person_id: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="86" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-311" value="+ get_id(): &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="112" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-312" value="+ get_full_name(): &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="138" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-313" value="+&lt;span style=&quot;font-weight: 700; text-align: center;&quot;&gt;{abstract}&lt;/span&gt;&amp;nbsp;main_menu(user_interface): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-306" vertex="1">
+          <mxGeometry y="164" width="350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-322" value="Transcript" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-630" y="-310" width="900" height="424" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-323" value="- _selected_courses: List[CourseSection]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-324" value="- _verified_courses: List[CourseSection] " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-325" value="- _finished_courses: Dict[Course, float] " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="78" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-326" value="- _student: Student   " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="104" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-327" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="130" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-328" value="+ Transcript(selected_courses: List[CourseSection], verified_courses: List[CourseSection], finished_courses: Dict[Course, float], student: Student)  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-329" value="+ set_selected_courses(selected_course_sections: List[CourseSection]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="164" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-330" value="+ set_verified_courses(verified_courses: List[CourseSection]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="190" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-331" value="+ add_selected_course(section: CourseSection): void " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="216" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-332" value="+ get_finished_courses(): Dict[Course, float]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="242" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-333" value="+ get_selected_courses(): List[CourseSection] " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="268" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-334" value="+ get_student(): Student&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="294" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-335" value="+ get_verified_courses(): List[CourseSection]  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="320" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-336" value=" + add_verified_course(verified_course: CourseSection): void  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="346" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-337" value="+ remove_selected_course(rejected_course: CourseSection): void " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="372" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-177" value="+ __str__(): str  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-322" vertex="1">
+          <mxGeometry y="398" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-338" value="Student" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1740" y="-590" width="480" height="358" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-339" value=" - _advisor: Advisor    " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="26" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-340" value=" - _transcript: Transcript  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="52" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-147" value="- _full_name: str" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="78" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-148" value="- _id: str " style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="108" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-341" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="138" width="480" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-342" value="+ Student(infos: List[str], student_id: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="146" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-343" value="+ update_selected_courses(selected_courses: List&amp;lt;CourseSection&amp;gt;): void " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="172" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-344" value="+ get_available_courses(all_courses: List&amp;lt;Course&amp;gt;): List&amp;lt;Course&amp;gt; " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="198" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-345" value="+ get_advisor(): Advisor   " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="224" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-346" value=" + get_transcript(): Transcript " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="254" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-347" value="+ retrieve_selected_courses(): List&amp;lt;CourseSection&amp;gt;  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="280" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-348" value="+ set_advisor(advisor: Advisor): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="306" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-349" value="+ main_menu(user_interface: UserInterface): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-338" vertex="1">
+          <mxGeometry y="332" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-378" value="Classroom" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-660" y="190" width="900" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-379" value="- _capacity: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-380" value="- _room_id: str&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-381" value="- _course_sections: List[CourseSection]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="78" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-383" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="104" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-384" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;room_id&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-385" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;check_location_conflict&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-387" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;remove_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="164" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-391" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="190" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-388" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_room_id&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;room_id&lt;/span&gt;: str): void&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="216" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-386" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_room_id&lt;/span&gt;(): str&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="242" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-389" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_capacity&lt;/span&gt;(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="268" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-390" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;set_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-378" vertex="1">
+          <mxGeometry y="294" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-404" value="CourseScheduler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-2740" y="-600" width="560" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-429" value="- &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;_check_semester_conflict&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;,&amp;nbsp; &lt;span class=&quot;hljs-attr&quot;&gt;time&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;date&lt;/span&gt;: str): bool&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="26" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-430" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;info&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attr&quot;&gt;scheduler_id&lt;/span&gt;: str)&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="52" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-431" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_time&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;time&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;date&lt;/span&gt;: str): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="78" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-432" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_class&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="104" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-433" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="130" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-68" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;courseObj&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Course&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Classroom&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="156" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-69" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="182" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-70" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_lecturer&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;CourseSection&#39;&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;lecturer&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;Lecturer&#39;&lt;/span&gt;): bood" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="208" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-72" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;main_menu&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;user_interface&lt;/span&gt;: &lt;span class=&quot;hljs-string&quot;&gt;&#39;UserInterface&#39;&lt;/span&gt;): void&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-404" vertex="1">
+          <mxGeometry y="234" width="560" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-434" value="&amp;lt;&amp;lt;static&amp;gt;&amp;gt;LoginSystemController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-610" y="-718" width="900" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-435" value="- _login_system: &lt;span class=&quot;hljs-type&quot;&gt;Optional&lt;/span&gt;[LoginSystemController]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-436" value="- _current_user: &lt;span class=&quot;hljs-type&quot;&gt;Optional&lt;/span&gt;[Person]&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-438" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="78" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-439" value="+ LoginSystemController(): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="86" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-440" value="+ get_login_system(): LoginSystemController" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-441" value="+ login(username: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;, password: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;): &lt;span class=&quot;hljs-built_in&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-442" value="+ _create_user(user_id: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;): &lt;span class=&quot;hljs-type&quot;&gt;Optional&lt;/span&gt;[Person]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="164" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-443" value="+ _create_student_without_advisor(user_id: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;): Student&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="190" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-444" value="+ send_notification_to_id(&lt;span class=&quot;hljs-built_in&quot;&gt;id&lt;/span&gt;: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;, message: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="216" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-445" value="+ send_notification_to_all(message: &lt;span class=&quot;hljs-built_in&quot;&gt;str&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="242" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-105" value="+ get_current_user(): &lt;span class=&quot;hljs-type&quot;&gt;Optional&lt;/span&gt;[Person]&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="268" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-106" value="+ logout(): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-434" vertex="1">
+          <mxGeometry y="294" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-447" value="&amp;lt;&amp;lt;static&amp;gt;&amp;gt;RegistrationController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="320" y="-733" width="900" height="506" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-448" value="- _registration_controller: Optional&amp;lt;RegistrationController&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-449" value="- _all_courses: List&amp;lt;Course&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-450" value="- _all_classrooms: List&amp;lt;Classroom&amp;gt;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="78" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-107" value=" - _all_lecturers: List&amp;lt;Lecturer&amp;gt;  " style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="104" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-451" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="134" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-452" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;RegistrationController&lt;/span&gt;(): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="142" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-453" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;_load_classrooms&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;file_path&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="168" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-454" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;_load_lecturers&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;file_path&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="194" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-455" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;_load_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;file_path&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="220" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-456" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;_load_waitlist&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="246" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-457" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_course_section_from_id&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;section_id&lt;/span&gt;: str): Optional&amp;lt;CourseSection&amp;gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="272" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-458" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_course_from_id&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_id&lt;/span&gt;: str): Optional&amp;lt;Course&amp;gt;&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="298" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-459" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_available_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;student&lt;/span&gt;: Student): List&amp;lt;Course&amp;gt;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="324" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-108" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;send_selected_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;selected_course_sections&lt;/span&gt;: List&amp;lt;CourseSection&amp;gt;, &lt;span class=&quot;hljs-attr&quot;&gt;current_user&lt;/span&gt;: Student): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="350" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-109" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;put_student_on_waiting_list&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="376" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-110" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_registration_controller&lt;/span&gt;(): RegistrationController" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="402" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-111" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_all_courses&lt;/span&gt;(): List&amp;lt;Course&amp;gt;&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="428" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-112" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_all_classrooms&lt;/span&gt;(): List&amp;lt;Classroom&amp;gt;&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="454" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-126" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_all_lecturers&lt;/span&gt;(): List&amp;lt;Lecturer&amp;gt;&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-447" vertex="1">
+          <mxGeometry y="480" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-461" value="CourseJsonHandler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="200" y="-1169" width="900" height="364" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-466" value="- _file_extension: str&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-467" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;__init__&lt;/span&gt;()&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-468" value="+&amp;nbsp;&lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;retrieve_info&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_id&lt;/span&gt;: str): List[str]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="78" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-469" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;new_capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="104" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-470" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_classroom&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;new_classroom&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="130" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-471" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_new_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection) : void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="156" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-60" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_new_classroom_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: Classroom, &lt;span class=&quot;hljs-attr&quot;&gt;new_capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="182" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-61" value="" style="endArrow=none;html=1;rounded=0;exitX=1.001;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.001;entryY=0.998;entryDx=0;entryDy=0;entryPerimeter=0;" parent="X_g6PZdBIGWw3gF6ynNo-461" source="X_g6PZdBIGWw3gF6ynNo-466" target="X_g6PZdBIGWw3gF6ynNo-466" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="279" as="sourcePoint" />
+            <mxPoint y="56" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-62" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;update_course_section_date_and_time&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;day&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;time&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="208" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-63" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_course&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_code&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;course_name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;prerequisites&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attr&quot;&gt;academic_year&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;credits&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;is_technical_elective&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int): void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="234" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-64" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_waiting_student&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;waiting_student_id&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="260" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-65" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;remove_waiting_student&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;waiting_student_id&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="286" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-66" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_section_to_lecturer&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;lecturer_ID&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="312" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-67" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;write_lecturer_to_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;lecturer_ID&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-461" vertex="1">
+          <mxGeometry y="338" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-474" value="UserJsonHandler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-710" y="-1200" width="900" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-207" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot; class=&quot;hljs-selector-tag&quot;&gt;-&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot; class=&quot;hljs-selector-tag&quot;&gt;_parameters&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;: &lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot; class=&quot;hljs-selector-tag&quot;&gt;str&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="26" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-475" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;check_user&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;user_name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;password&lt;/span&gt;: str): &lt;span class=&quot;hljs-selector-tag&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="56" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-476" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;write_all_selected_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attribute&quot;&gt;cs_list&lt;/span&gt;: List[CourseSection])" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="82" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-477" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;write_selected_courses_section&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attribute&quot;&gt;cs&lt;/span&gt;: CourseSection)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="108" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-478" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;write_verified_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attribute&quot;&gt;cs&lt;/span&gt;: CourseSection)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="134" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-479" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;remove_selected_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attribute&quot;&gt;cs&lt;/span&gt;: CourseSection)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="160" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-480" value="+&lt;span class=&quot;hljs-selector-tag&quot;&gt;retrieve_info&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;id&lt;/span&gt;: str): &lt;span class=&quot;hljs-selector-tag&quot;&gt;List&lt;/span&gt;&lt;span class=&quot;hljs-selector-attr&quot;&gt;[str]&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="186" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-210" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="X_g6PZdBIGWw3gF6ynNo-474" target="OKa2WA-v2peIcIL3JR4k-207" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint y="49" as="sourcePoint" />
+            <mxPoint x="450" y="209" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-211" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;write_notification&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student&lt;/span&gt;: Student, &lt;span class=&quot;hljs-attribute&quot;&gt;message&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="212" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-212" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;pull_notifications&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;student_id&lt;/span&gt;: str): &lt;span class=&quot;hljs-selector-tag&quot;&gt;List&lt;/span&gt;&lt;span class=&quot;hljs-selector-attr&quot;&gt;[str]&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="238" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-213" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;get_all_student_ids&lt;/span&gt;(): &lt;span class=&quot;hljs-selector-tag&quot;&gt;List&lt;/span&gt;&lt;span class=&quot;hljs-selector-attr&quot;&gt;[str]&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="264" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-214" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;create_dep_head&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;dep_ID&lt;/span&gt;: str)&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="290" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-215" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;create_scheduler&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;scheduler_ID&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="316" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-216" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;create_student&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;student_ID&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_ID&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="342" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-217" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;create_advisor&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_ID&lt;/span&gt;: str)&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="368" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-218" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;create_parameter&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;username&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;password&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;user_ID&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="X_g6PZdBIGWw3gF6ynNo-474" vertex="1">
+          <mxGeometry y="394" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-481" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&amp;nbsp;&amp;nbsp;&lt;br&gt;&lt;div&gt;JsonHandler&lt;/div&gt;" style="swimlane;whiteSpace=wrap;html=1;startSize=60;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="70" y="-1520" width="300" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="X_g6PZdBIGWw3gF6ynNo-482" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;/span&gt;+ retrieve_info(id: str): List[str]" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="X_g6PZdBIGWw3gF6ynNo-481" vertex="1">
+          <mxGeometry y="70" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="HYcFnsc3W27V8y_bnpC1-4" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="X_g6PZdBIGWw3gF6ynNo-338" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1000" y="-630" as="sourcePoint" />
+            <mxPoint x="-1160" y="-680" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1500" y="-680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HYcFnsc3W27V8y_bnpC1-5" value="" style="endArrow=none;html=1;rounded=0;exitX=0.518;exitY=0.008;exitDx=0;exitDy=0;exitPerimeter=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="X_g6PZdBIGWw3gF6ynNo-254" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1000" y="-740" as="sourcePoint" />
+            <mxPoint x="-1160" y="-680" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-920" y="-680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HYcFnsc3W27V8y_bnpC1-7" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" source="X_g6PZdBIGWw3gF6ynNo-474" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-230" y="-1090" as="sourcePoint" />
+            <mxPoint x="210" y="-1410" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-260" y="-1320" />
+              <mxPoint x="210" y="-1320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HYcFnsc3W27V8y_bnpC1-11" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="-1170" as="sourcePoint" />
+            <mxPoint x="200" y="-1320" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="640" y="-1320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-0" value="Admin" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-2160" y="-600" width="360" height="294" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-1" value="&lt;span class=&quot;hljs-selector-tag&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;hljs-selector-tag&quot;&gt;_user_json&lt;/span&gt;: &lt;span class=&quot;hljs-selector-tag&quot;&gt;UserJsonHandler&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="26" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-3" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="52" width="360" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-4" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;infos&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attribute&quot;&gt;admin_id&lt;/span&gt;: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="60" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-5" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;main_menu&lt;/span&gt;(user_interface) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="86" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-6" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_user&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;username&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;password&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;user_ID&lt;/span&gt;: str) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="112" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-7" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Student&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;student_ID&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_ID&lt;/span&gt;: str)&amp;nbsp; : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="138" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-8" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Advisor&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_ID&lt;/span&gt;: str) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="164" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-9" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Dep_head&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;Dep_ID&lt;/span&gt;: str) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="190" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-10" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Scheduler&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;scheduler_ID&lt;/span&gt;: str) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="216" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-11" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;check_user&lt;/span&gt;() :&amp;nbsp;&lt;span class=&quot;hljs-selector-tag&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="242" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-12" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;find_user&lt;/span&gt;() :&amp;nbsp;&lt;span class=&quot;hljs-selector-tag&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-0" vertex="1">
+          <mxGeometry y="268" width="360" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-14" value="" style="endArrow=none;html=1;rounded=0;endFill=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1980" y="-600" as="sourcePoint" />
+            <mxPoint x="-1500" y="-680" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-1980" y="-680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-15" value="" style="endArrow=none;html=1;rounded=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-2480" y="-601" as="sourcePoint" />
+            <mxPoint x="-1980" y="-680" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-2480" y="-680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-18" value="" style="endArrow=classic;html=1;rounded=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1770" y="-680" as="sourcePoint" />
+            <mxPoint x="-1770" y="-777" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-20" value="Admin Controller" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1320" y="-1250" width="498" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-21" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_advisor&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;advisor_ID&lt;/span&gt;: str): void&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="26" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-22" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Dep_head&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;Dep_ID&lt;/span&gt;: str): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="52" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-23" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Scheduler&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;Scheduler_ID&lt;/span&gt;: str): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="78" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-24" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_Student&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;Student_ID&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;Advisor_ID&lt;/span&gt;: str): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="104" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-25" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;add_user&lt;/span&gt;(&lt;span class=&quot;hljs-attribute&quot;&gt;username&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;password&lt;/span&gt;: str, &lt;span class=&quot;hljs-attribute&quot;&gt;user_ID&lt;/span&gt;: str): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="130" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-26" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;check_user&lt;/span&gt;(): str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="156" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-27" value="+ &lt;span class=&quot;hljs-selector-tag&quot;&gt;find_user&lt;/span&gt;():&amp;nbsp;&lt;span class=&quot;hljs-selector-tag&quot;&gt;str&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-20" vertex="1">
+          <mxGeometry y="182" width="498" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-77" value="Department Head" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="350" y="170" width="900" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-78" value="- department_head_id: str&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-81" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="52" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-82" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;increase_course_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;coursesection&lt;/span&gt;: CourseSection, &lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="60" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-83" value="&amp;nbsp;+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;create_course&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_code&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;course_name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;prerequisites&lt;/span&gt;: List&amp;lt;Course&amp;gt;, &lt;span class=&quot;hljs-attr&quot;&gt;academic_year&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;credits&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;technical_elective&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="86" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-84" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;main_menu&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;user_interface&lt;/span&gt;: UserInterface): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-90" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;__init__&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;infos&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attr&quot;&gt;department_head_id&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-77" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-91" value="Lecturer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1300" y="-1010" width="480" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-92" value="  - _course_sections: List[CourseSection]     " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="26" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-93" value=" - _name: str    " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="52" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-104" value="- _lecturer_id: str  " style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="78" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-94" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="108" width="480" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-95" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;Lecturer&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;lecturer_id&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;course_sections&lt;/span&gt;: List[str]): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="116" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-96" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_section&lt;/span&gt;: CourseSection): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="142" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-97" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;check_lecturer_conflict&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;day&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;hour&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="168" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-98" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;get_lecturer_id&lt;/span&gt;(): str&amp;nbsp; &amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-91" vertex="1">
+          <mxGeometry y="194" width="480" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-127" value="SchedulerController                    " style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="360" y="-150" width="900" height="242" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-132" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="26" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-133" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;view_courses&lt;/span&gt;(): str&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="34" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-134" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;view_course_sections&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;index&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): str&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="60" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-135" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_capacity&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;capacity&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="86" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-136" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_time&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;time&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;date&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-137" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_class&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;section&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-138" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;add_course_section&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;classroom&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;hour&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;day&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="164" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-139" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;create_course&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;course_code&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;course_name&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;prerequisites&lt;/span&gt;: List[str], &lt;span class=&quot;hljs-attr&quot;&gt;academic_year&lt;/span&gt;: str, &lt;span class=&quot;hljs-attr&quot;&gt;credits&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;technical_elective&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;): &lt;span class=&quot;hljs-keyword&quot;&gt;void&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="190" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-140" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;edit_section_lecturer&lt;/span&gt;(course:int, section:int , &lt;span class=&quot;hljs-attr&quot;&gt;lecturer&lt;/span&gt;: str): &lt;span class=&quot;hljs-keyword&quot;&gt;bool&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-127" vertex="1">
+          <mxGeometry y="216" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-163" value="   StudentAffairs  " style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1740" y="-180" width="480" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-164" value="  - _full_name: str     " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="26" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-165" value="  - _id: str   " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="52" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-168" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="78" width="480" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-169" value="+ StudentAffairs(infos: List[str], affair_id: str)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="86" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-170" value=" + main_menu(user_interface: UserInterface): void   " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="112" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-171" value="+ send_notification(student: Student, message: str): void  " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-163" vertex="1">
+          <mxGeometry y="138" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-178" value="UserInterface" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1710" y="80" width="900" height="658" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-179" value="- login_system_controller: LoginSystemController " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="26" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-180" value=" - registration_controller: RegistrationController " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="52" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-183" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="78" width="900" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-184" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;main&lt;/span&gt;()&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="86" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-185" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;course_registration_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="112" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-186" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;login_screen&lt;/span&gt;(): void&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="138" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-187" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;view_weekly_schedule&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="164" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-188" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;student_main_screen&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="190" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-189" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;log_out&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="216" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-190" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;advisor_main_screen&lt;/span&gt;() : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="242" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-191" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;course_verification_screen&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="268" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-192" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;scheduler_main_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="294" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-193" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;schedule_management_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="320" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-194" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;department_head_main_screen&lt;/span&gt;() :void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="346" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-195" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;course_adding_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="372" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-196" value="&amp;nbsp;+ &lt;span class=&quot;hljs-built_in&quot;&gt;edit_section_capacity_screen&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="398" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-197" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;edit_section_day_time_screen&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="424" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-198" value="&amp;nbsp;+ &lt;span class=&quot;hljs-built_in&quot;&gt;edit_section_class_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="450" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-199" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;add_course_section_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="476" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-200" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;admin_main_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="502" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-201" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;new_person_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="528" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-202" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;new_student_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="554" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-203" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;new_advisor_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="580" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-204" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;new_scheduler_screen&lt;/span&gt;():void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="606" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-205" value="+ &lt;span class=&quot;hljs-built_in&quot;&gt;new_dep_head_screen&lt;/span&gt;(): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-178" vertex="1">
+          <mxGeometry y="632" width="900" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-219" value="   VerificationComtroller" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="-1170" y="-164" width="480" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-220" value="  - _selected_student: Student       " style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="26" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-222" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="52" width="480" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-223" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;view_student_list&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;advisor&lt;/span&gt;: Advisor) : str" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="60" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-224" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;select_student&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;index&lt;/span&gt;: &lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;, &lt;span class=&quot;hljs-attr&quot;&gt;advisor&lt;/span&gt;: Advisor) : bool" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="86" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-225" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;view_selected_list&lt;/span&gt;():&amp;nbsp; List[str]&amp;nbsp; &amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="112" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-226" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;send_verified_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;verified_courses&lt;/span&gt;: List[&lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="138" width="480" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="OKa2WA-v2peIcIL3JR4k-227" value="+ &lt;span class=&quot;hljs-title function_ invoke__&quot;&gt;send_rejected_courses&lt;/span&gt;(&lt;span class=&quot;hljs-attr&quot;&gt;rejected_courses&lt;/span&gt;: List[&lt;span class=&quot;hljs-keyword&quot;&gt;int&lt;/span&gt;]) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OKa2WA-v2peIcIL3JR4k-219" vertex="1">
+          <mxGeometry y="164" width="480" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

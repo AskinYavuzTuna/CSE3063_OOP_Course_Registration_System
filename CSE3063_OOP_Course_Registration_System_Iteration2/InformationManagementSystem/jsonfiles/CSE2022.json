@@ -1,0 +1,21 @@
+{
+    "type": "Course",
+    "prerequisites": ["CSE2225"],
+    "courseName": "CSE2022 - Technical Comm. and Entrepreneurship",
+    "academicYear": "3",
+    "courseSections": [
+      {
+        "sectionNumber": "1",
+        "day": "Wednesday",
+        "time": "14:00-14:50",
+        "room": "M2.103"
+      },
+      {
+        "sectionNumber": "2",
+        "day": "Friday",
+        "time": "14:00-14:50",
+        "room": "M2.Z11"
+      }
+    ]
+  }
+  

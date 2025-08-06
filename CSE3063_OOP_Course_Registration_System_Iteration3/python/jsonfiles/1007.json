@@ -1,0 +1,9 @@
+{
+    "type": "student",
+    "name": "Fatma Öz",
+    "advisorId": "2002",
+    "selectedCourseSections": [],
+    "verifiedCourseSections": [],
+    "finishedCourses": [ "CSE1242-4.0", "CSE1200-3.5", "CSE2138-2.0", "CSE2225-2.0", "CSE3033-2.5", "CSE2022-3.0" ]
+  }
+  

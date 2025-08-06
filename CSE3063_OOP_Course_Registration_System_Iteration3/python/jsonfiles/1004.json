@@ -1,0 +1,9 @@
+{
+    "type": "student",
+    "name": "Elif Demir",
+    "advisorId": "2001",
+    "selectedCourseSections": [],
+    "verifiedCourseSections": [],
+    "finishedCourses": [ "CSE1242-3.5", "CSE1200-4.0" ]
+  }
+  

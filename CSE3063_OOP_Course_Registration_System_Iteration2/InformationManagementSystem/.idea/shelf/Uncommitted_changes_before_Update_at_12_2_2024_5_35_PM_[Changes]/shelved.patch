@@ -1,0 +1,28 @@
+Index: src/test/java/jsonfiles/parameters.json
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/test/java/jsonfiles/parameters.json b/src/test/java/jsonfiles/parameters.json
+new file mode 100644
+--- /dev/null	(date 1733146137623)
++++ b/src/test/java/jsonfiles/parameters.json	(date 1733146137623)
+@@ -0,0 +1,17 @@
++[
++    {
++      "username": "user1",
++      "password": "password1",
++      "userId": "001"
++    },
++    {
++      "username": "user2",
++      "password": "password2",
++      "userId": "002"
++    },
++    {
++      "username": "user3",
++      "password": "password3",
++      "userId": "003"
++    }
++  ]
+\ No newline at end of file

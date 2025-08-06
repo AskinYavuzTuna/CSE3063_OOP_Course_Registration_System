@@ -1,0 +1,11 @@
+[
+    {
+        "type": "lecturer",
+        "name": "Mehmet Kaya",
+        "lecturerID" : "6001",
+        "givenCourseSections": [
+            "CSE2022.1"
+        ]
+    }
+
+]

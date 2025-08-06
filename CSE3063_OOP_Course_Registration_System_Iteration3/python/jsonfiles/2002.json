@@ -1,0 +1,9 @@
+{
+    "type": "advisor",
+    "name": "Prof. Mehmet Yıldız",
+    "advisorId": "2002",
+    "students": [
+      "1005","1006","1007","1008"
+    ]
+  }
+  

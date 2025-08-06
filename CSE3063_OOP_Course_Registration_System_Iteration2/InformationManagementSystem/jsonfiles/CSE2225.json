@@ -1,0 +1,21 @@
+{
+    "type": "Course",
+    "prerequisites": ["CSE1242"],
+    "courseName": "CSE2225 - Data Structures",
+    "academicYear": "2",
+    "courseSections": [
+      {
+        "sectionNumber": "1",
+        "day": "Wednesday",
+        "time": "09:00-09:50",
+        "room": "M1.Z06"
+      },
+      {
+        "sectionNumber": "2",
+        "day": "Friday",
+        "time": "14:00-14:50",
+        "room": "M2.Z11"
+      }
+    ]
+  }
+  

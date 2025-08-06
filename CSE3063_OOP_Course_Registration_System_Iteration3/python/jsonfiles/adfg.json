@@ -1,0 +1,9 @@
+{
+  "type": "Course",
+  "prerequisites": [],
+  "credits": "4",
+  "courseName": "dg",
+  "academicYear": "7",
+  "courseSections": [],
+  "technical_elective": "1"
+}

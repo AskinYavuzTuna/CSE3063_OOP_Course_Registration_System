@@ -1,0 +1,9 @@
+{
+    "type": "advisor",
+    "name": "Dr. Ayşe Erkan",
+    "advisorId": "2001",
+    "students": [
+      "1001","1002","1003","1004"
+    ]
+  }
+  

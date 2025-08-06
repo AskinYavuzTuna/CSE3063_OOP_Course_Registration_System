@@ -1,0 +1,9 @@
+{
+    "type": "student",
+    "name": "Ayşe Taş",
+    "advisorId": "2002",
+    "selectedCourseSections": [],
+    "verifiedCourseSections": [],
+    "finishedCourses": [ "CSE1242-4.0", "CSE1200-4.0", "CSE2138-4.0", "CSE2225-4.0" ]
+  }
+  
